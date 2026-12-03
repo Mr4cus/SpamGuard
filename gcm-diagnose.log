@@ -1,0 +1,214 @@
+﻿Diagnose log at 2026-12-03T02:22:15Z
+
+AppPath: C:\Program Files\Git\ucrt64\bin\git-credential-manager.exe
+InstallDir: C:\Program Files\Git\ucrt64\bin\
+Version: 3.1.0+5c25c980e233961639704b4201a1e0e0e8a32326
+
+------------
+Diagnostic: Environment
+Outcome: Success
+Log:
+OSType: Windows
+OSVersion: 10.0.26300.0
+Reading environment variables
+Variables:
+GIT_EXEC_PATH=C:/Program Files/Git/ucrt64/libexec/git-core
+ALLUSERSPROFILE=C:\ProgramData
+CHROME_CRASHPAD_PIPE_NAME=\\.\pipe\crashpad_34684_TDZUZXNBPZBEZMSI
+CommonProgramFiles=C:\Program Files\Common Files
+EFC_11788_4126798990=1
+TEMP=C:\Users\testu\AppData\Local\Temp
+LOGONSERVER=\\LAPTOP-E264KKC4
+APPDATA=C:\Users\testu\AppData\Roaming
+OPENCODE_DISABLE_EMBEDDED_WEB_UI=true
+ProgramFiles=C:\Program Files
+Path=C:/Program Files/Git/ucrt64/libexec/git-core;C:\Program Files\Git\ucrt64\bin;C:\Program Files\Git\usr\bin;C:\Users\testu\bin;C:\Program Files\Eclipse Adoptium\jdk-21.0.13.9-hotspot\bin;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\Program Files\NVIDIA Corporation\NVIDIA NvDLISR;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\dotnet\;C:\Program Files\WSL\;C:\Program Files\Git\cmd;C:\Users\testu\AppData\Local\Programs\Python\Python313\Scripts\;C:\Users\testu\AppData\Local\Programs\Python\Python313\;C:\Users\testu\AppData\Local\Microsoft\WindowsApps;C:\Users\testu\AppData\Local\Programs\Microsoft VS Code\bin;C:\Program Files (x86)\Nmap;C:\Users\testu\AppData\Local\GitHubDesktop\bin
+USERPROFILE=C:\Users\testu
+OS=Windows_NT
+AI_AGENT=opencode
+ProgramW6432=C:\Program Files
+SystemRoot=C:\WINDOWS
+TMP=C:\Users\testu\AppData\Local\Temp
+PROCESSOR_ARCHITECTURE=AMD64
+OPENCODE_CLIENT=desktop
+PSModulePath=C:\Users\testu\Documents\WindowsPowerShell\Modules;C:\Program Files\WindowsPowerShell\Modules;C:\WINDOWS\system32\WindowsPowerShell\v1.0\Modules
+EFC_11788_1592913036=1
+OPENCODE_EXPERIMENTAL_ICON_DISCOVERY=true
+OneDriveConsumer=C:\Users\testu\OneDrive
+OPENCODE=1
+PROCESSOR_LEVEL=25
+USERNAME=ROG
+ProgramData=C:\ProgramData
+QT_DEVICE_PIXEL_RATIO=auto
+LOCALAPPDATA=C:\Users\testu\AppData\Local
+ComSpec=C:\WINDOWS\system32\cmd.exe
+PROCESSOR_IDENTIFIER=AMD64 Family 25 Model 68 Stepping 1, AuthenticAMD
+USERDOMAIN_ROAMINGPROFILE=LAPTOP-E264KKC4
+OneDrive=C:\Users\testu\OneDrive
+MSYSTEM=UCRT64
+TMPDIR=C:\Users\testu\AppData\Local\Temp
+windir=C:\WINDOWS
+TERM=xterm-256color
+SESSIONNAME=Console
+CommonProgramW6432=C:\Program Files\Common Files
+USERDOMAIN=LAPTOP-E264KKC4
+HOME=C:\Users\testu
+HOMEPATH=\Users\testu
+PATHEXT=.COM;.EXE;.BAT;.CMD;.VBS;.VBE;.JS;.JSE;.WSF;.WSH;.MSC;.CPL
+NUMBER_OF_PROCESSORS=16
+COMPUTERNAME=LAPTOP-E264KKC4
+OPENCODE_EXPERIMENTAL_FILEWATCHER=true
+DriverData=C:\Windows\System32\Drivers\DriverData
+OPENCODE_TERMINAL=1
+HOMEDRIVE=C:
+LC_CTYPE=C.UTF-8
+CommonProgramFiles(x86)=C:\Program Files (x86)\Common Files
+NO_PROXY=127.0.0.1,localhost,::1
+PUBLIC=C:\Users\Public
+PT7HOME=C:\PacketTracer
+PROCESSOR_REVISION=4401
+GIT_TRACE2_PARENT_SID=598c98b6-c547-43ef-9507-63c378c08468
+OPENCODE_SESSION_ID=ses_dc94ac32effer2HZudp8q94nkF
+ProgramFiles(x86)=C:\Program Files (x86)
+GIT_TRACE2_PARENT_NAME=diagnose
+SystemDrive=C:
+ACSetupSvcPort=23210
+RlsSvcPort=22112
+VBOX_MSI_INSTALL_PATH=C:\Program Files\Oracle\VirtualBox\
+PLINK_PROTOCOL=ssh
+AGENT=1
+JAVA_HOME=C:\Program Files\Eclipse Adoptium\jdk-21.0.13.9-hotspot\
+ACSvcPort=17532
+------------
+Diagnostic: File system
+Outcome: Success
+Log:
+Temporary directory is 'C:\Users\testu\AppData\Local\Temp\'
+Checking basic file I/O
+Writing to temporary file 'C:\Users\testu\AppData\Local\Temp\decc41c6a7ec48b0d9a2d269'
+Reading from temporary file 'C:\Users\testu\AppData\Local\Temp\decc41c6a7ec48b0d9a2d269'
+Deleting temporary file 'C:\Users\testu\AppData\Local\Temp\decc41c6a7ec48b0d9a2d269'
+Testing IFileSystem instance
+UserHomePath: C:\Users\testu
+UserDataDirectoryPath: C:\Users\testu\.gcm
+GetCurrentDirectory(): C:\SpamGuard
+------------
+Diagnostic: Networking
+Outcome: Success
+Log:
+Checking networking and HTTP stack
+Creating HTTP client
+IsNetworkAvailable: True
+Sending HEAD request to http://example.com
+Sending HEAD request to https://example.com
+Acquiring free TCP port
+Got port 55044
+Testing local HTTP loopback connections...
+Creating new HTTP listener for http://localhost:55044/
+Waiting for loopback connection
+Writing response
+Waiting for response data
+Loopback connection data OK
+------------
+Diagnostic: Git
+Outcome: Success
+Log:
+Getting Git version
+Git version is '2.56.1.windows.2'
+Locating current repository
+Git repository at 'C:/SpamGuard/.git'
+Listing all Git configuration
+Git configuration:
+file:C:/Program Files/Git/etc/gitconfig	diff.astextplain.textconv=astextplain
+file:C:/Program Files/Git/etc/gitconfig	filter.lfs.clean=git-lfs clean -- %f
+file:C:/Program Files/Git/etc/gitconfig	filter.lfs.smudge=git-lfs smudge -- %f
+file:C:/Program Files/Git/etc/gitconfig	filter.lfs.process=git-lfs filter-process
+file:C:/Program Files/Git/etc/gitconfig	filter.lfs.required=true
+file:C:/Program Files/Git/etc/gitconfig	http.sslbackend=schannel
+file:C:/Program Files/Git/etc/gitconfig	core.autocrlf=true
+file:C:/Program Files/Git/etc/gitconfig	core.fscache=true
+file:C:/Program Files/Git/etc/gitconfig	core.symlinks=false
+file:C:/Program Files/Git/etc/gitconfig	pull.rebase=false
+file:C:/Program Files/Git/etc/gitconfig	credential.helper=manager
+file:C:/Program Files/Git/etc/gitconfig	credential.https://dev.azure.com.usehttppath=true
+file:C:/Program Files/Git/etc/gitconfig	init.defaultbranch=master
+file:C:/Users/testu/.gitconfig	user.name=Mr4cus
+file:C:/Users/testu/.gitconfig	user.email=materwan637@gmail.com
+file:.git/config	core.repositoryformatversion=0
+file:.git/config	core.filemode=false
+file:.git/config	core.bare=false
+file:.git/config	core.logallrefupdates=true
+file:.git/config	core.symlinks=false
+file:.git/config	core.ignorecase=true
+file:.git/config	remote.origin.url=https://github.com/Mr4cus/SpamGuard.git
+file:.git/config	remote.origin.fetch=+refs/heads/*:refs/remotes/origin/*
+file:.git/config	branch.develop.remote=origin
+file:.git/config	branch.develop.merge=refs/heads/develop
+file:.git/config	branch.develop.vscode-merge-base=origin/develop
+file:.git/config	branch.feature/ml-training.vscode-merge-base=origin/develop
+------------
+Diagnostic: Credential storage
+Outcome: Success
+Log:
+Credential store is: Windows Credential Manager
+Writing test credential...
+Reading test credential...
+Deleting test credential
+------------
+Diagnostic: Microsoft Entra authentication
+Outcome: Success
+Log:
+Checking Git Credential Manager MSAL token cache
+CacheDirectory: C:\Users\testu\.gcm
+CacheFileName: msal.cache
+CacheFilePath: C:\Users\testu\.gcm\msal.cache
+Creating cache helper
+Verifying MSAL token cache persistence
+Checking shared Microsoft developer tool MSAL token cache
+CacheDirectory: C:\Users\testu\AppData\Local\.IdentityService
+CacheFileName: msal.cache
+CacheFilePath: C:\Users\testu\AppData\Local\.IdentityService\msal.cache
+Creating cache helper
+Verifying MSAL token cache persistence
+------------
+Diagnostic: GitHub API
+Outcome: Error
+Exception: System.Threading.Tasks.TaskCanceledException: The request was canceled due to the configured HttpClient.Timeout of 15 seconds elapsing.
+ ---> System.TimeoutException: The operation was canceled.
+ ---> System.Threading.Tasks.TaskCanceledException: The operation was canceled.
+ ---> System.IO.IOException: Unable to read data from the transport connection: L’opération d’entrée/sortie a été abandonnée en raison de l’arrêt d’un thread ou à la demande d’une application..
+ ---> System.Net.Sockets.SocketException (995): L’opération d’entrée/sortie a été abandonnée en raison de l’arrêt d’un thread ou à la demande d’une application.
+   --- End of inner exception stack trace ---
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.ThrowException(SocketError, CancellationToken) + 0x3d
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.System.Threading.Tasks.Sources.IValueTaskSource<System.Int32>.GetResult(Int16) + 0x58
+   at System.Net.Security.SslStream.<EnsureFullTlsFrameAsync>d__170`1.MoveNext() + 0x1c2
+--- End of stack trace from previous location ---
+   at System.Runtime.CompilerServices.PoolingAsyncValueTaskMethodBuilder`1.StateMachineBox`1.System.Threading.Tasks.Sources.IValueTaskSource<TResult>.GetResult(Int16) + 0x23
+   at System.Net.Security.SslStream.<ReadAsyncInternal>d__172`1.MoveNext() + 0x701
+--- End of stack trace from previous location ---
+   at System.Runtime.CompilerServices.PoolingAsyncValueTaskMethodBuilder`1.StateMachineBox`1.System.Threading.Tasks.Sources.IValueTaskSource<TResult>.GetResult(Int16) + 0x23
+   at System.Net.Http.HttpConnection.<FillAsync>d__82.MoveNext() + 0x1f9
+--- End of stack trace from previous location ---
+   at System.Net.Http.HttpConnection.ChunkedEncodingReadStream.<CopyToAsyncCore>d__8.MoveNext() + 0x175
+   --- End of inner exception stack trace ---
+   at System.Net.Http.HttpConnection.ChunkedEncodingReadStream.<CopyToAsyncCore>d__8.MoveNext() + 0x4a3
+--- End of stack trace from previous location ---
+   at System.Net.Http.HttpConnectionResponseContent.<<SerializeToStreamAsync>g__Impl|6_0>d.MoveNext() + 0x97
+--- End of stack trace from previous location ---
+   at System.Net.Http.HttpContent.<LoadIntoBufferAsyncCore>d__53.MoveNext() + 0x176
+--- End of stack trace from previous location ---
+   at System.Net.Http.HttpClient.<<SendAsync>g__Core|83_0>d.MoveNext() + 0x1c3
+   --- End of inner exception stack trace ---
+   --- End of inner exception stack trace ---
+   at System.Net.Http.HttpClient.HandleFailure(Exception, Boolean, HttpResponseMessage, CancellationTokenSource, CancellationToken, CancellationTokenSource) + 0x2e4
+   at System.Net.Http.HttpClient.<<SendAsync>g__Core|83_0>d.MoveNext() + 0x36c
+--- End of stack trace from previous location ---
+   at GitHub.GitHubRestApi.<GetMetaInfoAsync>d__5.MoveNext() + 0x1cf
+--- End of stack trace from previous location ---
+   at GitHub.Diagnostics.GitHubApiDiagnostic.<RunInternalAsync>d__2.MoveNext() + 0x7a
+--- End of stack trace from previous location ---
+   at GitCredentialManager.Diagnostics.Diagnostic.<RunAsync>d__6.MoveNext() + 0x8a
+Log:
+Using 'https://github.com/' as API target.
+Querying '/meta' endpoint
+Unhandled exception: The request was canceled due to the configured HttpClient.Timeout of 15 seconds elapsing.
