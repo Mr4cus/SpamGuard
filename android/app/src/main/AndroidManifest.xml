@@ -25,7 +25,7 @@
             </intent-filter>
         </activity>
 
-        <Activity
+        <activity
         android:name=".ui.ModeleActivity"
         android:exported="false"
         android:parentActivityName=".ui.MainActivity" />
