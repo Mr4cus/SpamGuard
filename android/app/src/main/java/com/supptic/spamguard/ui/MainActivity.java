@@ -22,6 +22,7 @@ import com.google.android.material.textfield.TextInputLayout;
 import com.supptic.spamguard.R;
 import com.supptic.spamguard.model.ReponseAnalyse;
 import com.supptic.spamguard.viewmodel.AnalyseViewModel;
+import android.content.Intent;
 public class MainActivity extends AppCompatActivity {
     private AnalyseViewModel viewModel;
     private TextInputLayout tilMessage;
@@ -38,7 +39,7 @@ public class MainActivity extends AppCompatActivity {
         cardResultat = findViewById(R.id.cardResultat);
         // Menu de la barre (entrées ajoutées aux étapes 5 et 6)
         MaterialToolbar toolbar = findViewById(R.id.toolbar);
-        toolbar.setOnMenuItemClickListener(item -> {
+      toolbar.setOnMenuItemClickListener(item -> {
             int id = item.getItemId();
             if (id == R.id.action_historique) {
                 startActivity(new Intent(this, HistoriqueActivity.class));
