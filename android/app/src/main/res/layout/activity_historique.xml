@@ -75,3 +75,18 @@
     </LinearLayout> 
  
 </androidx.coordinatorlayout.widget.CoordinatorLayout> 
+<<<<<<< HEAD
+Le menu de cet écran, res/menu/menu_historique.xml : 
+<?xml version="1.0" encoding="utf-8"?> 
+<menu xmlns:android="http://schemas.android.com/apk/res/android" 
+    xmlns:app="http://schemas.android.com/apk/res-auto"> 
+ 
+    <item 
+        android:id="@+id/action_vider" 
+        android:icon="@drawable/ic_delete_sweep" 
+        android:title="@string/vider" 
+        app:iconTint="@color/on_primary" 
+        app:showAsAction="ifRoom" /> 
+</menu>
+=======
+>>>>>>> cde00d58e4db4a19e009d7ea25b03b18339814b8
