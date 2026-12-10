@@ -24,10 +24,6 @@
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
         </activity>
-        <Activity
-        android:name=".ui.ModeleActivity"
-        android:exported="false"
-        android:parentActivityName=".ui.MainActivity" />
     </application>
 
 </manifest>
