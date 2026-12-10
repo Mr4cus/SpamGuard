@@ -43,4 +43,4 @@ ViewModelProvider(this).get(AnalyseViewModel.class);
             layoutVide.setVisibility(liste.isEmpty() ? View.VISIBLE : View.GONE); 
         }); 
     } 
-} 
+}

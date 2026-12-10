@@ -47,9 +47,8 @@ viewType) {
 Locale.FRANCE); 
  
         private final ImageView ivIcone; 
-        private final TextView tvTexte, tvVerdict, tvHeure, tvPourcentage; 
- 
-        AnalyseViewHolder(@NonNull View itemView) { 
+        private final TextView tvTexte, tvVerdict, tvHeure, tvPourcentage;
+         AnalyseViewHolder(@NonNull View itemView) { 
             super(itemView); 
             ivIcone = itemView.findViewById(R.id.ivIcone); 
             tvTexte = itemView.findViewById(R.id.tvTexte); 

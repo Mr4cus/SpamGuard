@@ -4,16 +4,3 @@
     android:title="@string/menu_historique" 
     app:iconTint="@color/on_primary" 
     app:showAsAction="always" /> 
-Dans MainActivity, remplacer toolbar.setOnMenuItemClickListener(item -> false); par : 
-toolbar.setOnMenuItemClickListener(item -> { 
-    if (item.getItemId() == R.id.action_historique) { 
-        startActivity(new Intent(this, HistoriqueActivity.class)); 
-        return true; 
-    } 
-    return false; 
-}); 
-(ajouter import android.content.Intent;). Dans AndroidManifest.xml, sous MainActivity : 
-<activity 
-    android:name=".ui.HistoriqueActivity" 
-    android:exported="false" 
-    android:parentActivityName=".ui.MainActivity" />
