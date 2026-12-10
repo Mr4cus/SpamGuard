@@ -38,17 +38,12 @@ public class MainActivity extends AppCompatActivity {
         // Menu de la barre (entrées ajoutées aux étapes 5 et 6)
         MaterialToolbar toolbar = findViewById(R.id.toolbar);
         toolbar.setOnMenuItemClickListener(item -> { 
-    if (item.getItemId() == R.id.action_historique) { 
-        startActivity(new Intent(this, HistoriqueActivity.class)); 
-        return true; 
-    } 
-    return false; 
+          if (item.getItemId() == R.id.action_historique) { 
+             startActivity(new Intent(this, HistoriqueActivity.class)); 
+             return true; 
+          } 
+          return false; 
 }); 
-(ajouter import android.content.Intent;). Dans AndroidManifest.xml, sous MainActivity : 
-<activity 
-    android:name=".ui.HistoriqueActivity" 
-    android:exported="false" 
-    android:parentActivityName=".ui.MainActivity" />
         // Bouton Coller
         findViewById(R.id.btnColler).setOnClickListener(v -> collerDepuisPressePapiers());
         // Exemples
