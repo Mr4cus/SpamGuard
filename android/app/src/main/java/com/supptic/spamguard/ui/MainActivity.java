@@ -21,6 +21,7 @@ import com.google.android.material.textfield.TextInputLayout;
 import com.supptic.spamguard.R;
 import com.supptic.spamguard.model.ReponseAnalyse;
 import com.supptic.spamguard.viewmodel.AnalyseViewModel;
+import android.content.Intent;
 public class MainActivity extends AppCompatActivity {
     private AnalyseViewModel viewModel;
     private TextInputLayout tilMessage;
@@ -44,6 +45,7 @@ public class MainActivity extends AppCompatActivity {
           } 
           return false; 
 }); 
+
         // Bouton Coller
         findViewById(R.id.btnColler).setOnClickListener(v -> collerDepuisPressePapiers());
         // Exemples
