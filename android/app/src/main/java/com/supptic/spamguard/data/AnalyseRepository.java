@@ -4,6 +4,7 @@ import androidx.lifecycle.LiveData;
 import androidx.lifecycle.MutableLiveData;
 import com.google.gson.JsonParser;
 import com.supptic.spamguard.model.Analyse;
+import com.supptic.spamguard.model.EtatServeur;
 import com.supptic.spamguard.model.InfosModele;
 import com.supptic.spamguard.model.ReponseAnalyse;
 import com.supptic.spamguard.model.RequeteAnalyse;
@@ -37,6 +38,9 @@ public class AnalyseRepository {
     }
     public void infosModele(Rappel<InfosModele> rappel) {
         executer(api.infosModele(), rappel);
+    }
+    public void getEtatServeur(Rappel<EtatServeur> rappel) {
+        executer(api.getEtatServeur(), rappel);
     }
     public void viderHistorique() {
         historique.setValue(new ArrayList<>());
